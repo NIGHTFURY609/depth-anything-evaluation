@@ -53,8 +53,9 @@ def build_net(cfg: dict, mode: str, seed: int):
 
 def loader(ds, tcfg: dict, generator, shuffle: bool = True, workers: int | None = None):
     workers = tcfg["num_workers"] if workers is None else workers
+    # No pinned memory: under WSL it caused repeated "CUDA error: unknown error" crashes (DECISIONS.md, 2026-12-05).
     return DataLoader(ds, batch_size=tcfg["batch"], shuffle=shuffle, generator=generator, drop_last=True,
-                      num_workers=workers, pin_memory=True, persistent_workers=False)
+                      num_workers=workers, pin_memory=False, persistent_workers=False)
 
 
 def train_run(cfg: dict, args) -> dict:

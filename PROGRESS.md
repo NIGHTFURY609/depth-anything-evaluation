@@ -184,6 +184,19 @@ Settings, the review, the bug and the sanity outcomes are in DECISIONS.md (2026-
   - Not rerun or relaxed.
 - **One-epoch check:** not run separately. Epoch 1 of the first S1 run stands in for it (bar: val AbsRel below 0.1131).
 - **Queue:** committed at `32272ce`, started by the author on 2026-11-08 at 11:52 (an attempt at 11:48 was restarted before finishing an epoch). Epoch 0 gives val AbsRel 0.1131, matching Phase 2.
+- **Runs 1-2 done (2026-11-08):**
+
+  | Run | Best val AbsRel (epoch) | Grass | Vegetation | `edge_depth` | Far grass |
+  | --- | --- | --- | --- | --- | --- |
+  | Untrained (epoch 0) | 0.1131 | 0.0755 | 0.1154 | 0.3726 | 0.2971 |
+  | LoRA lr 5e-5 | 0.0633 (11 of 14, early stop) | 0.0402 | 0.0646 | 0.2408 | 0.1026 |
+  | LoRA lr 1e-4 | 0.0627 (11 of 14, early stop) | 0.0396 | 0.0637 | 0.2263 | 0.1020 |
+
+  Run 2 hit `CUDA error: unknown error` at epoch 14; the queue's automatic resume finished it.
+- **Stop on 2026-11-08 (~14:59 UTC):** a minute after run 3 started, with no error logged. No low-memory event in Windows, so the cause is unknown; probably sleep or shutdown. The queue sat idle until 2026-12-05.
+- **Restart, 2026-12-05 12:17 UTC:** about 3 min later, the WSL VM itself was stopped from outside. One second earlier, Windows logged "Virtual Memory Minimum Too Low" (Application Popup, event 26). Windows was out of commit: Brave, Claude, another Hyper-V VM and others held about 18 GB with WSL idle, C: had 3.6 GB free so the page file couldn't grow, and training lets WSL reach its 12 GB cap. The author then freed C: and the page file grew.
+- **Restart, 2026-12-05 12:47 UTC:** run 3 reached epoch 4 (best 0.0638), then hit the CUDA error twice: 43 s into epoch 5, and 6.5 min after the automatic resume. The queue stopped.
+- **Fix:** pinned memory turned off in the loader (DECISIONS.md, 2026-12-05). Run 3's partial outputs moved to `*_aborted-pinned` (checkpoints, `results/phase3/runs/`). Its TensorBoard folder `runs/lora_lr2e-04_ld0.5_s0` couldn't be moved while TensorBoard was open. Run 3 restarts from epoch 0. 201 tests pass.
 
 ### Next
 

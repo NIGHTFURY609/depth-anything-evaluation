@@ -350,6 +350,24 @@ Consequence for the paper: the depth objective is effectively a log-error object
 - `scripts/eval.py --out` writes elsewhere than `results/phase2/<split>`, so Phase 3 and 4 never overwrite the Phase 2 tables. No metric code changed.
 - `scripts/infer.py --checkpoint --name` caches a fine-tuned model's predictions under `pred/<name>/`, with model ID `<base>+<name>@<checkpoint sha256[:12]>`.
 
+## 2026-12-05: pinned memory turned off for training
+
+**Decision.** `scripts/train.py` builds its DataLoaders with `pin_memory=False` (was `True`).
+
+**Why.** Training crashed three times with `CUDA error: unknown error`: run 2 at epoch 14 on 2026-11-08, and run 3 twice on 2026-12-05 (epoch 5, and again 6.5 min after resuming). Each time the process then aborted inside PyTorch's pinned-memory allocator (`CachingHostAllocatorImpl::free`).
+- Under WSL, pinned memory has to be locked in Windows RAM. NVIDIA's WSL notes list pinned system memory as limited.
+- Windows was close to out of memory during the 2026-12-05 crashes: 2.6 GB RAM free, WSL using 9.6 GB.
+- This is the likeliest cause, not a proven one: the queue log keeps no Python traceback frames.
+
+**Effect on results.** None on the numbers. Pinning only changes how batches are copied to the GPU, not their values. Copies may be slightly slower; compare epoch times with the earlier ~6-7.5 min.
+
+**Effect on provenance.** `scripts/train.py` is in the run fingerprint, so:
+- Runs 1-2 (lr 5e-5 and 1e-4) were trained with pinning and keep their old code hash.
+- Runs 3-9 use the new hash.
+- Run 3 (lr 2e-4) could not resume and restarts from epoch 0. Its partial attempt (best 0.0638 at epoch 4) is kept as `*_aborted-pinned` and is not used.
+
+**If the crashes continue,** pinning was not the cause. Next suspects: memory pressure on Windows generally, and GPU heat or power on the laptop.
+
 ## 2026-11-02: working rules
 
 - Never touch WSL distro `Ubuntu-26.04` or change `.wslconfig`.
