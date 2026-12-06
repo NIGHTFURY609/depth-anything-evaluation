@@ -1,0 +1,307 @@
+[2026-11-08 11:48:52] queue start: stages all, only -
+[2026-11-08 11:48:52] S1 lora_lr5e-05_ld0.5_s0: start
+[2026-11-08 11:50:14] lora_lr5e-05_ld0.5_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-11-08 11:52:09] queue start: stages all, only -
+[2026-11-08 11:52:09] S1 lora_lr5e-05_ld0.5_s0: start
+[2026-11-08 11:53:27] lora_lr5e-05_ld0.5_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-11-08 11:59:39] lora_lr5e-05_ld0.5_s0: epoch 1/20 loss -1.7493 val absrel_all 0.0717 (best 0.0717 @ 1) 371s
+[2026-11-08 12:05:44] lora_lr5e-05_ld0.5_s0: epoch 2/20 loss -2.0142 val absrel_all 0.0710 (best 0.0710 @ 2) 365s
+[2026-11-08 12:11:43] lora_lr5e-05_ld0.5_s0: epoch 3/20 loss -2.0752 val absrel_all 0.0687 (best 0.0687 @ 3) 359s
+[2026-11-08 12:17:44] lora_lr5e-05_ld0.5_s0: epoch 4/20 loss -2.1167 val absrel_all 0.0677 (best 0.0677 @ 4) 360s
+[2026-11-08 12:23:43] lora_lr5e-05_ld0.5_s0: epoch 5/20 loss -2.1465 val absrel_all 0.0653 (best 0.0653 @ 5) 358s
+[2026-11-08 12:29:50] lora_lr5e-05_ld0.5_s0: epoch 6/20 loss -2.1707 val absrel_all 0.0670 (best 0.0653 @ 5) 366s
+[2026-11-08 12:35:52] lora_lr5e-05_ld0.5_s0: epoch 7/20 loss -2.1974 val absrel_all 0.0650 (best 0.0650 @ 7) 361s
+[2026-11-08 12:42:01] lora_lr5e-05_ld0.5_s0: epoch 8/20 loss -2.2182 val absrel_all 0.0651 (best 0.0650 @ 7) 368s
+[2026-11-08 12:48:10] lora_lr5e-05_ld0.5_s0: epoch 9/20 loss -2.2395 val absrel_all 0.0645 (best 0.0645 @ 9) 368s
+[2026-11-08 12:54:16] lora_lr5e-05_ld0.5_s0: epoch 10/20 loss -2.2608 val absrel_all 0.0662 (best 0.0645 @ 9) 366s
+[2026-11-08 13:00:26] lora_lr5e-05_ld0.5_s0: epoch 11/20 loss -2.2840 val absrel_all 0.0633 (best 0.0633 @ 11) 369s
+[2026-11-08 13:06:29] lora_lr5e-05_ld0.5_s0: epoch 12/20 loss -2.3054 val absrel_all 0.0649 (best 0.0633 @ 11) 363s
+[2026-11-08 13:12:33] lora_lr5e-05_ld0.5_s0: epoch 13/20 loss -2.3242 val absrel_all 0.0642 (best 0.0633 @ 11) 362s
+[2026-11-08 13:18:38] lora_lr5e-05_ld0.5_s0: epoch 14/20 loss -2.3440 val absrel_all 0.0634 (best 0.0633 @ 11) 365s
+[2026-11-08 13:18:38] {"name": "lora_lr5e-05_ld0.5_s0", "spec": {"mode": "lora", "lambda_d": 0.5, "seed": 0, "lr": 5e-05, "name": "lora_lr5e-05_ld0.5_s0"}, "best_epoch": 11, "epochs_run": 14, "stopped": "early", "train_seconds": 5100, "best_val": {"val_absrel_all": 0.06329572062738656, "val_n_absrel_all": 464, "val_absrel_grass": 0.04018730306994292, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06455508306087411, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.24075871885158606, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.10261928278563144, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.0002117726961335415, "val_conf_median": 44.79514592577671}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-11-08 13:19:00] S1 lora_lr5e-05_ld0.5_s0: finished in 1.45 h
+[2026-11-08 13:19:00] S1 lora_lr1e-04_ld0.5_s0: start
+[2026-11-08 13:20:43] lora_lr1e-04_ld0.5_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-11-08 13:27:04] lora_lr1e-04_ld0.5_s0: epoch 1/20 loss -1.7932 val absrel_all 0.0699 (best 0.0699 @ 1) 380s
+[2026-11-08 13:33:14] lora_lr1e-04_ld0.5_s0: epoch 2/20 loss -2.0455 val absrel_all 0.0671 (best 0.0671 @ 2) 369s
+[2026-11-08 13:39:26] lora_lr1e-04_ld0.5_s0: epoch 3/20 loss -2.0966 val absrel_all 0.0688 (best 0.0671 @ 2) 372s
+[2026-11-08 13:45:41] lora_lr1e-04_ld0.5_s0: epoch 4/20 loss -2.1402 val absrel_all 0.0658 (best 0.0658 @ 4) 374s
+[2026-11-08 13:52:02] lora_lr1e-04_ld0.5_s0: epoch 5/20 loss -2.1713 val absrel_all 0.0641 (best 0.0641 @ 5) 379s
+[2026-11-08 13:58:21] lora_lr1e-04_ld0.5_s0: epoch 6/20 loss -2.1932 val absrel_all 0.0646 (best 0.0641 @ 5) 378s
+[2026-11-08 14:04:37] lora_lr1e-04_ld0.5_s0: epoch 7/20 loss -2.2218 val absrel_all 0.0649 (best 0.0641 @ 5) 375s
+[2026-11-08 14:11:00] lora_lr1e-04_ld0.5_s0: epoch 8/20 loss -2.2423 val absrel_all 0.0636 (best 0.0636 @ 8) 383s
+[2026-11-08 14:17:32] lora_lr1e-04_ld0.5_s0: epoch 9/20 loss -2.2676 val absrel_all 0.0637 (best 0.0636 @ 8) 390s
+[2026-11-08 14:23:58] lora_lr1e-04_ld0.5_s0: epoch 10/20 loss -2.2901 val absrel_all 0.0644 (best 0.0636 @ 8) 385s
+[2026-11-08 14:30:25] lora_lr1e-04_ld0.5_s0: epoch 11/20 loss -2.3133 val absrel_all 0.0627 (best 0.0627 @ 11) 386s
+[2026-11-08 14:36:51] lora_lr1e-04_ld0.5_s0: epoch 12/20 loss -2.3392 val absrel_all 0.0628 (best 0.0627 @ 11) 383s
+[2026-11-08 14:43:16] lora_lr1e-04_ld0.5_s0: epoch 13/20 loss -2.3649 val absrel_all 0.0638 (best 0.0627 @ 11) 384s
+[2026-11-08 14:48:12] Traceback (most recent call last):
+[2026-11-08 14:48:12] torch.AcceleratorError: CUDA error: unknown error
+[2026-11-08 14:48:12] Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-11-08 14:48:37] terminate called after throwing an instance of 'c10::AcceleratorError'
+[2026-11-08 14:48:37] Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-11-08 14:48:37] frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x788748d7205d in /home/jeswin/envs/da3ft/lib/python3.11/site-packages/torch/lib/libc10.so)
+[2026-11-08 14:49:36] lora_lr1e-04_ld0.5_s0: FAILED (exit -6, attempt 1). Last output:
+[2026-11-08 14:49:36]   frame #19: <unknown function> + 0x913d3c (0x56ce3536ad3c in /home/jeswin/envs/da3ft/bin/python)
+[2026-11-08 14:49:36]   frame #20: <unknown function> + 0x2a1ca (0x78877d42a1ca in /lib/x86_64-linux-gnu/libc.so.6)
+[2026-11-08 14:49:36]   frame #21: __libc_start_main + 0x8b (0x78877d42a28b in /lib/x86_64-linux-gnu/libc.so.6)
+[2026-11-08 14:49:36]   frame #22: <unknown function> + 0xbd740a (0x56ce3562e40a in /home/jeswin/envs/da3ft/bin/python)
+[2026-11-08 14:49:36]   
+[2026-11-08 14:49:36]   *** Aborted at 1794149317 (unix time) try "date -d @1794149317" if you are using GNU date ***
+[2026-11-08 14:49:36]   PC: @     0x78877d49ec0c pthread_kill
+[2026-11-08 14:49:36]   *** SIGABRT (@0x3e8000044f3) received by PID 17651 (TID 0x78877d667740) from PID 17651; stack trace: ***
+[2026-11-08 14:49:36]       @     0x78877d4a1fb3 (/usr/lib/x86_64-linux-gnu/libc.so.6+0xa1fb2)
+[2026-11-08 14:49:36]       @     0x788600fd98e8 (/home/jeswin/envs/da3ft/lib/python3.11/site-packages/pycolmap/_core.cpython-311-x86_64-linux-gnu.so+0x15098e7)
+[2026-11-08 14:49:36]       @     0x78877d445330 (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4532f)
+[2026-11-08 14:49:36]       @     0x78877d49ec0c pthread_kill
+[2026-11-08 14:49:36]       @     0x78877d44527e gsignal
+[2026-11-08 14:49:36]       @     0x78877d4288ff abort
+[2026-11-08 14:49:36]       @     0x78874a0a5ff5 (/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33+0xa5ff4)
+[2026-11-08 14:49:36]       @     0x78874a0bb0da (/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33+0xbb0d9)
+[2026-11-08 14:49:36]       @     0x78874a0a58e6 __cxa_call_terminate
+[2026-11-08 14:49:36]       @     0x78874a0ba8ba __gxx_personality_v0
+[2026-11-08 14:49:36]       @     0x78877d047b06 (/usr/lib/x86_64-linux-gnu/libgcc_s.so.1+0x22b05)
+[2026-11-08 14:49:36]       @     0x78877d0485cd _Unwind_Resume
+[2026-11-08 14:49:36]       @     0x788639f14fef at::CachingHostAllocatorImpl<c10::cuda::CUDAStream, std::unique_ptr<c10::cuda::CUDAEvent, std::function<void (c10::cuda::CUDAEvent*)> >, at::HostBlock<c10::cuda::CUDAStream> >::free(void*)
+[2026-11-08 14:49:36]       @     0x788748d538e4 c10::intrusive_ptr<c10::StorageImpl, c10::detail::intrusive_target_default_null_type<c10::StorageImpl> >::reset_not_null_(c10::StorageImpl*)
+[2026-11-08 14:49:36]       @     0x788748d4d279 c10::TensorImpl::~TensorImpl() [clone .localalias]
+[2026-11-08 14:49:36]       @     0x788684a511dd THPVariable_clear(THPVariable*)
+[2026-11-08 14:49:36]       @     0x788684a51271 THPVariable_dealloc(_object*)
+[2026-11-08 14:49:36]       @     0x56ce3525ca74 subtype_dealloc
+[2026-11-08 14:49:36]       @     0x56ce352f3983 dict_dealloc
+[2026-11-08 14:49:36]       @     0x56ce35a64662 frame_dealloc
+[2026-11-08 14:49:36]       @     0x56ce35a95beb tb_dealloc
+[2026-11-08 14:49:36]       @     0x56ce35a95bd6 tb_dealloc
+[2026-11-08 14:49:36]       @     0x56ce35a95bd6 tb_dealloc
+[2026-11-08 14:49:36]       @     0x56ce35a95bd6 tb_dealloc
+[2026-11-08 14:49:36]       @     0x56ce350c3c55 PyDict_SetItem
+[2026-11-08 14:49:36]       @     0x56ce352fd177 finalize_modules
+[2026-11-08 14:49:36]       @     0x56ce352fc160 Py_FinalizeEx
+[2026-11-08 14:49:36]       @     0x56ce3530baa5 Py_RunMain
+[2026-11-08 14:49:36]       @     0x56ce3536af1e pymain_main
+[2026-11-08 14:49:36]       @     0x56ce3536ad3c main
+[2026-11-08 14:49:36]       @     0x78877d42a1ca (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9)
+[2026-11-08 14:49:36]       @     0x78877d42a28b __libc_start_main
+[2026-11-08 14:49:36] S1 lora_lr1e-04_ld0.5_s0: retrying (resumes)
+[2026-11-08 14:50:46] lora_lr1e-04_ld0.5_s0: resuming after epoch 13
+[2026-11-08 14:58:25] lora_lr1e-04_ld0.5_s0: epoch 14/20 loss -2.3905 val absrel_all 0.0634 (best 0.0627 @ 11) 458s
+[2026-11-08 14:58:25] {"name": "lora_lr1e-04_ld0.5_s0", "spec": {"mode": "lora", "lambda_d": 0.5, "seed": 0, "lr": 0.0001, "name": "lora_lr1e-04_ld0.5_s0"}, "best_epoch": 11, "epochs_run": 14, "stopped": "early", "train_seconds": 5396, "best_val": {"val_absrel_all": 0.0626641635907888, "val_n_absrel_all": 464, "val_absrel_grass": 0.0396058904635489, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06366179049839128, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.22630645239770328, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.10197214483657425, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.00025424579577069636, "val_conf_median": 46.59937532194729}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-11-08 14:58:43] S1 lora_lr1e-04_ld0.5_s0: finished in 1.66 h
+[2026-11-08 14:58:43] S1 lora_lr2e-04_ld0.5_s0: start
+[2026-12-05 12:17:44] queue start: stages all, only -
+[2026-12-05 12:17:44] S1 lora_lr5e-05_ld0.5_s0: already done, skipped
+[2026-12-05 12:17:44] S1 lora_lr1e-04_ld0.5_s0: already done, skipped
+[2026-12-05 12:17:44] S1 lora_lr2e-04_ld0.5_s0: start
+[2026-12-05 12:19:07] lora_lr2e-04_ld0.5_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-05 12:47:35] queue start: stages all, only -
+[2026-12-05 12:47:35] S1 lora_lr5e-05_ld0.5_s0: already done, skipped
+[2026-12-05 12:47:35] S1 lora_lr1e-04_ld0.5_s0: already done, skipped
+[2026-12-05 12:47:35] S1 lora_lr2e-04_ld0.5_s0: start
+[2026-12-05 12:49:04] lora_lr2e-04_ld0.5_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-05 12:56:04] lora_lr2e-04_ld0.5_s0: epoch 1/20 loss -1.8334 val absrel_all 0.0688 (best 0.0688 @ 1) 418s
+[2026-12-05 13:03:14] lora_lr2e-04_ld0.5_s0: epoch 2/20 loss -2.0695 val absrel_all 0.0655 (best 0.0655 @ 2) 429s
+[2026-12-05 13:10:35] lora_lr2e-04_ld0.5_s0: epoch 3/20 loss -2.1225 val absrel_all 0.0657 (best 0.0655 @ 2) 439s
+[2026-12-05 13:18:04] lora_lr2e-04_ld0.5_s0: epoch 4/20 loss -2.1637 val absrel_all 0.0638 (best 0.0638 @ 4) 448s
+[2026-12-05 13:18:47] Traceback (most recent call last):
+[2026-12-05 13:18:48] torch.AcceleratorError: CUDA error: unknown error
+[2026-12-05 13:18:48] Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-12-05 13:19:14] terminate called after throwing an instance of 'c10::AcceleratorError'
+[2026-12-05 13:19:14] Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-12-05 13:19:14] frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x715379b7205d in /home/jeswin/envs/da3ft/lib/python3.11/site-packages/torch/lib/libc10.so)
+[2026-12-05 13:20:57] lora_lr2e-04_ld0.5_s0: FAILED (exit -6, attempt 1). Last output:
+[2026-12-05 13:20:57]   frame #19: <unknown function> + 0x913d3c (0x63863478dd3c in /home/jeswin/envs/da3ft/bin/python)
+[2026-12-05 13:20:57]   frame #20: <unknown function> + 0x2a1ca (0x7153ae22a1ca in /lib/x86_64-linux-gnu/libc.so.6)
+[2026-12-05 13:20:57]   frame #21: __libc_start_main + 0x8b (0x7153ae22a28b in /lib/x86_64-linux-gnu/libc.so.6)
+[2026-12-05 13:20:57]   frame #22: <unknown function> + 0xbd740a (0x638634a5140a in /home/jeswin/envs/da3ft/bin/python)
+[2026-12-05 13:20:57]   
+[2026-12-05 13:20:57]   *** Aborted at 1796476754 (unix time) try "date -d @1796476754" if you are using GNU date ***
+[2026-12-05 13:20:57]   PC: @     0x7153ae29ebec pthread_kill
+[2026-12-05 13:20:57]   *** SIGABRT (@0x3e80000033c) received by PID 828 (TID 0x7153ae5d9740) from PID 828; stack trace: ***
+[2026-12-05 13:20:57]       @     0x7153ae2a1f93 (/usr/lib/x86_64-linux-gnu/libc.so.6+0xa1f92)
+[2026-12-05 13:20:57]       @     0x715231fd98e8 (/home/jeswin/envs/da3ft/lib/python3.11/site-packages/pycolmap/_core.cpython-311-x86_64-linux-gnu.so+0x15098e7)
+[2026-12-05 13:20:57]       @     0x7153ae245330 (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4532f)
+[2026-12-05 13:20:57]       @     0x7153ae29ebec pthread_kill
+[2026-12-05 13:20:57]       @     0x7153ae24527e gsignal
+[2026-12-05 13:20:57]       @     0x7153ae2288ff abort
+[2026-12-05 13:20:57]       @     0x71537aea5ff5 (/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33+0xa5ff4)
+[2026-12-05 13:20:57]       @     0x71537aebb0da (/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33+0xbb0d9)
+[2026-12-05 13:20:57]       @     0x71537aea58e6 __cxa_call_terminate
+[2026-12-05 13:20:57]       @     0x71537aeba8ba __gxx_personality_v0
+[2026-12-05 13:20:57]       @     0x7153adfbbb06 (/usr/lib/x86_64-linux-gnu/libgcc_s.so.1+0x22b05)
+[2026-12-05 13:20:57]       @     0x7153adfbc5cd _Unwind_Resume
+[2026-12-05 13:20:57]       @     0x71526ad14fef at::CachingHostAllocatorImpl<c10::cuda::CUDAStream, std::unique_ptr<c10::cuda::CUDAEvent, std::function<void (c10::cuda::CUDAEvent*)> >, at::HostBlock<c10::cuda::CUDAStream> >::free(void*)
+[2026-12-05 13:20:57]       @     0x715379b538e4 c10::intrusive_ptr<c10::StorageImpl, c10::detail::intrusive_target_default_null_type<c10::StorageImpl> >::reset_not_null_(c10::StorageImpl*)
+[2026-12-05 13:20:57]       @     0x715379b4d279 c10::TensorImpl::~TensorImpl() [clone .localalias]
+[2026-12-05 13:20:57]       @     0x7152b58511dd THPVariable_clear(THPVariable*)
+[2026-12-05 13:20:57]       @     0x7152b5851271 THPVariable_dealloc(_object*)
+[2026-12-05 13:20:57]       @     0x63863467fa74 subtype_dealloc
+[2026-12-05 13:20:57]       @     0x638634716983 dict_dealloc
+[2026-12-05 13:20:57]       @     0x638634e87662 frame_dealloc
+[2026-12-05 13:20:57]       @     0x638634eb8beb tb_dealloc
+[2026-12-05 13:20:57]       @     0x638634eb8bd6 tb_dealloc
+[2026-12-05 13:20:57]       @     0x638634eb8bd6 tb_dealloc
+[2026-12-05 13:20:57]       @     0x638634eb8bd6 tb_dealloc
+[2026-12-05 13:20:57]       @     0x6386344e6c55 PyDict_SetItem
+[2026-12-05 13:20:57]       @     0x638634720177 finalize_modules
+[2026-12-05 13:20:57]       @     0x63863471f160 Py_FinalizeEx
+[2026-12-05 13:20:57]       @     0x63863472eaa5 Py_RunMain
+[2026-12-05 13:20:57]       @     0x63863478df1e pymain_main
+[2026-12-05 13:20:57]       @     0x63863478dd3c main
+[2026-12-05 13:20:57]       @     0x7153ae22a1ca (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9)
+[2026-12-05 13:20:57]       @     0x7153ae22a28b __libc_start_main
+[2026-12-05 13:20:57] S1 lora_lr2e-04_ld0.5_s0: retrying (resumes)
+[2026-12-05 13:21:58] lora_lr2e-04_ld0.5_s0: resuming after epoch 4
+[2026-12-05 13:28:22] Traceback (most recent call last):
+[2026-12-05 13:28:22] torch.AcceleratorError: CUDA error: unknown error
+[2026-12-05 13:28:22] Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-12-05 13:28:40] terminate called after throwing an instance of 'c10::AcceleratorError'
+[2026-12-05 13:28:40] Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-12-05 13:28:40] frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7864ae97205d in /home/jeswin/envs/da3ft/lib/python3.11/site-packages/torch/lib/libc10.so)
+[2026-12-05 13:30:11] lora_lr2e-04_ld0.5_s0: FAILED (exit -6, attempt 2). Last output:
+[2026-12-05 13:30:11]   frame #19: <unknown function> + 0x913d3c (0x61e90aafbd3c in /home/jeswin/envs/da3ft/bin/python)
+[2026-12-05 13:30:11]   frame #20: <unknown function> + 0x2a1ca (0x7864e322a1ca in /lib/x86_64-linux-gnu/libc.so.6)
+[2026-12-05 13:30:11]   frame #21: __libc_start_main + 0x8b (0x7864e322a28b in /lib/x86_64-linux-gnu/libc.so.6)
+[2026-12-05 13:30:11]   frame #22: <unknown function> + 0xbd740a (0x61e90adbf40a in /home/jeswin/envs/da3ft/bin/python)
+[2026-12-05 13:30:11]   
+[2026-12-05 13:30:11]   *** Aborted at 1796477320 (unix time) try "date -d @1796477320" if you are using GNU date ***
+[2026-12-05 13:30:11]   PC: @     0x7864e329ebec pthread_kill
+[2026-12-05 13:30:11]   *** SIGABRT (@0x3e800000bb1) received by PID 2993 (TID 0x7864e3458740) from PID 2993; stack trace: ***
+[2026-12-05 13:30:11]       @     0x7864e32a1f93 (/usr/lib/x86_64-linux-gnu/libc.so.6+0xa1f92)
+[2026-12-05 13:30:11]       @     0x786366dd98e8 (/home/jeswin/envs/da3ft/lib/python3.11/site-packages/pycolmap/_core.cpython-311-x86_64-linux-gnu.so+0x15098e7)
+[2026-12-05 13:30:11]       @     0x7864e3245330 (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4532f)
+[2026-12-05 13:30:11]       @     0x7864e329ebec pthread_kill
+[2026-12-05 13:30:11]       @     0x7864e324527e gsignal
+[2026-12-05 13:30:11]       @     0x7864e32288ff abort
+[2026-12-05 13:30:11]       @     0x7864afca5ff5 (/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33+0xa5ff4)
+[2026-12-05 13:30:11]       @     0x7864afcbb0da (/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33+0xbb0d9)
+[2026-12-05 13:30:11]       @     0x7864afca58e6 __cxa_call_terminate
+[2026-12-05 13:30:11]       @     0x7864afcba8ba __gxx_personality_v0
+[2026-12-05 13:30:11]       @     0x7864e2e27b06 (/usr/lib/x86_64-linux-gnu/libgcc_s.so.1+0x22b05)
+[2026-12-05 13:30:11]       @     0x7864e2e285cd _Unwind_Resume
+[2026-12-05 13:30:11]       @     0x78639fb14fef at::CachingHostAllocatorImpl<c10::cuda::CUDAStream, std::unique_ptr<c10::cuda::CUDAEvent, std::function<void (c10::cuda::CUDAEvent*)> >, at::HostBlock<c10::cuda::CUDAStream> >::free(void*)
+[2026-12-05 13:30:11]       @     0x7864ae9538e4 c10::intrusive_ptr<c10::StorageImpl, c10::detail::intrusive_target_default_null_type<c10::StorageImpl> >::reset_not_null_(c10::StorageImpl*)
+[2026-12-05 13:30:11]       @     0x7864ae94d279 c10::TensorImpl::~TensorImpl() [clone .localalias]
+[2026-12-05 13:30:11]       @     0x7863ea6511dd THPVariable_clear(THPVariable*)
+[2026-12-05 13:30:11]       @     0x7863ea651271 THPVariable_dealloc(_object*)
+[2026-12-05 13:30:11]       @     0x61e90a9eda74 subtype_dealloc
+[2026-12-05 13:30:11]       @     0x61e90aa84983 dict_dealloc
+[2026-12-05 13:30:11]       @     0x61e90b1f5662 frame_dealloc
+[2026-12-05 13:30:11]       @     0x61e90b226beb tb_dealloc
+[2026-12-05 13:30:11]       @     0x61e90b226bd6 tb_dealloc
+[2026-12-05 13:30:11]       @     0x61e90b226bd6 tb_dealloc
+[2026-12-05 13:30:11]       @     0x61e90b226bd6 tb_dealloc
+[2026-12-05 13:30:11]       @     0x61e90a854c55 PyDict_SetItem
+[2026-12-05 13:30:11]       @     0x61e90aa8e177 finalize_modules
+[2026-12-05 13:30:11]       @     0x61e90aa8d160 Py_FinalizeEx
+[2026-12-05 13:30:11]       @     0x61e90aa9caa5 Py_RunMain
+[2026-12-05 13:30:11]       @     0x61e90aafbf1e pymain_main
+[2026-12-05 13:30:11]       @     0x61e90aafbd3c main
+[2026-12-05 13:30:11]       @     0x7864e322a1ca (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9)
+[2026-12-05 13:30:11]       @     0x7864e322a28b __libc_start_main
+[2026-12-05 13:30:11] Stopped after two failures of the same run. Send the lines above to Claude.
+[2026-12-05 13:45:05] queue start: stages all, only - (plan only)
+[2026-12-05 13:45:05] S1 lora_lr5e-05_ld0.5_s0: done
+[2026-12-05 13:45:05] S1 lora_lr1e-04_ld0.5_s0: done
+[2026-12-05 13:45:05] S1 lora_lr2e-04_ld0.5_s0: to run
+[2026-12-05 13:45:05] S1: no selection yet (cannot select: unfinished runs ['lora_lr2e-04_ld0.5_s0'])
+[2026-12-05 13:45:05] queue end
+[2026-12-05 13:47:56] queue start: stages all, only -
+[2026-12-05 13:47:56] S1 lora_lr5e-05_ld0.5_s0: already done, skipped
+[2026-12-05 13:47:56] S1 lora_lr1e-04_ld0.5_s0: already done, skipped
+[2026-12-05 13:47:56] S1 lora_lr2e-04_ld0.5_s0: start
+[2026-12-05 13:49:21] lora_lr2e-04_ld0.5_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-05 13:56:06] lora_lr2e-04_ld0.5_s0: epoch 1/20 loss -1.8283 val absrel_all 0.0688 (best 0.0688 @ 1) 404s
+[2026-12-05 14:02:36] lora_lr2e-04_ld0.5_s0: epoch 2/20 loss -2.0663 val absrel_all 0.0654 (best 0.0654 @ 2) 389s
+[2026-12-05 14:09:12] lora_lr2e-04_ld0.5_s0: epoch 3/20 loss -2.1167 val absrel_all 0.0674 (best 0.0654 @ 2) 396s
+[2026-12-05 14:15:54] lora_lr2e-04_ld0.5_s0: epoch 4/20 loss -2.1655 val absrel_all 0.0652 (best 0.0652 @ 4) 400s
+[2026-12-05 14:22:32] lora_lr2e-04_ld0.5_s0: epoch 5/20 loss -2.1963 val absrel_all 0.0623 (best 0.0623 @ 5) 398s
+[2026-12-05 14:28:50] lora_lr2e-04_ld0.5_s0: epoch 6/20 loss -2.2235 val absrel_all 0.0632 (best 0.0623 @ 5) 377s
+[2026-12-05 14:35:09] lora_lr2e-04_ld0.5_s0: epoch 7/20 loss -2.2521 val absrel_all 0.0634 (best 0.0623 @ 5) 378s
+[2026-12-05 14:41:36] lora_lr2e-04_ld0.5_s0: epoch 8/20 loss -2.2796 val absrel_all 0.0638 (best 0.0623 @ 5) 386s
+[2026-12-05 14:41:36] {"name": "lora_lr2e-04_ld0.5_s0", "spec": {"mode": "lora", "lambda_d": 0.5, "seed": 0, "lr": 0.0002, "name": "lora_lr2e-04_ld0.5_s0"}, "best_epoch": 5, "epochs_run": 8, "stopped": "early", "train_seconds": 3129, "best_val": {"val_absrel_all": 0.0622852773113017, "val_n_absrel_all": 464, "val_absrel_grass": 0.03837575367988913, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06370898024187133, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.23193544945992858, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.09391808228070496, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.00022374938151456276, "val_conf_median": 43.48297199709662}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-05 14:41:55] S1 lora_lr2e-04_ld0.5_s0: finished in 0.90 h
+[2026-12-05 14:41:55] S1: selected lora_lr2e-04_ld0.5_s0 (val absrel_all 0.0623)
+[2026-12-05 14:41:55] S2 lora_lr2e-04_ld0.1_s0: start
+[2026-12-06 08:27:07] queue start: stages all, only -
+[2026-12-06 08:27:07] S1 lora_lr5e-05_ld0.5_s0: already done, skipped
+[2026-12-06 08:27:07] S1 lora_lr1e-04_ld0.5_s0: already done, skipped
+[2026-12-06 08:27:07] S1 lora_lr2e-04_ld0.5_s0: already done, skipped
+[2026-12-06 08:27:07] S1: selected lora_lr2e-04_ld0.5_s0 (val absrel_all 0.0623)
+[2026-12-06 08:27:07] S2 lora_lr2e-04_ld0.1_s0: start
+[2026-12-06 08:28:29] lora_lr2e-04_ld0.1_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-06 08:34:43] lora_lr2e-04_ld0.1_s0: epoch 1/20 loss -1.8764 val absrel_all 0.0666 (best 0.0666 @ 1) 373s
+[2026-12-06 08:41:00] lora_lr2e-04_ld0.1_s0: epoch 2/20 loss -2.1217 val absrel_all 0.0648 (best 0.0648 @ 2) 377s
+[2026-12-06 08:47:38] lora_lr2e-04_ld0.1_s0: epoch 3/20 loss -2.1723 val absrel_all 0.0627 (best 0.0627 @ 3) 397s
+[2026-12-06 08:53:58] lora_lr2e-04_ld0.1_s0: epoch 4/20 loss -2.2134 val absrel_all 0.0627 (best 0.0627 @ 4) 379s
+[2026-12-06 09:00:13] lora_lr2e-04_ld0.1_s0: epoch 5/20 loss -2.2472 val absrel_all 0.0619 (best 0.0619 @ 5) 374s
+[2026-12-06 09:06:21] lora_lr2e-04_ld0.1_s0: epoch 6/20 loss -2.2708 val absrel_all 0.0617 (best 0.0617 @ 6) 368s
+[2026-12-06 09:12:39] lora_lr2e-04_ld0.1_s0: epoch 7/20 loss -2.3000 val absrel_all 0.0614 (best 0.0614 @ 7) 377s
+[2026-12-06 09:18:51] lora_lr2e-04_ld0.1_s0: epoch 8/20 loss -2.3238 val absrel_all 0.0625 (best 0.0614 @ 7) 371s
+[2026-12-06 09:25:16] lora_lr2e-04_ld0.1_s0: epoch 9/20 loss -2.3462 val absrel_all 0.0621 (best 0.0614 @ 7) 384s
+[2026-12-06 09:31:34] lora_lr2e-04_ld0.1_s0: epoch 10/20 loss -2.3729 val absrel_all 0.0630 (best 0.0614 @ 7) 377s
+[2026-12-06 09:31:34] {"name": "lora_lr2e-04_ld0.1_s0", "spec": {"mode": "lora", "lambda_d": 0.1, "seed": 0, "lr": 0.0002, "name": "lora_lr2e-04_ld0.1_s0"}, "best_epoch": 7, "epochs_run": 10, "stopped": "early", "train_seconds": 3778, "best_val": {"val_absrel_all": 0.06144606319608722, "val_n_absrel_all": 464, "val_absrel_grass": 0.03955240141108735, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06249516188351612, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.2272729159122045, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.101421681289766, "val_n_absrel_grass_far": 385, "val_conf_floor": 1.6363700910196916e-05, "val_conf_median": 51.84667553726969}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-06 09:31:50] S2 lora_lr2e-04_ld0.1_s0: finished in 1.08 h
+[2026-12-06 09:31:50] S2 lora_lr2e-04_ld0.5_s0: already done, skipped
+[2026-12-06 09:31:50] S2 lora_lr2e-04_ld1_s0: start
+[2026-12-06 09:33:26] lora_lr2e-04_ld1_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-06 09:40:01] lora_lr2e-04_ld1_s0: epoch 1/20 loss -1.7793 val absrel_all 0.0691 (best 0.0691 @ 1) 394s
+[2026-12-06 09:46:39] lora_lr2e-04_ld1_s0: epoch 2/20 loss -2.0157 val absrel_all 0.0679 (best 0.0679 @ 2) 396s
+[2026-12-06 09:53:56] lora_lr2e-04_ld1_s0: epoch 3/20 loss -2.0713 val absrel_all 0.0679 (best 0.0679 @ 2) 436s
+[2026-12-06 10:01:01] lora_lr2e-04_ld1_s0: epoch 4/20 loss -2.1121 val absrel_all 0.0670 (best 0.0670 @ 4) 424s
+[2026-12-06 10:07:56] lora_lr2e-04_ld1_s0: epoch 5/20 loss -2.1447 val absrel_all 0.0652 (best 0.0652 @ 5) 414s
+[2026-12-06 10:14:41] lora_lr2e-04_ld1_s0: epoch 6/20 loss -2.1774 val absrel_all 0.0651 (best 0.0651 @ 6) 404s
+[2026-12-06 10:21:24] lora_lr2e-04_ld1_s0: epoch 7/20 loss -2.2117 val absrel_all 0.0645 (best 0.0645 @ 7) 402s
+[2026-12-06 10:28:10] lora_lr2e-04_ld1_s0: epoch 8/20 loss -2.2368 val absrel_all 0.0655 (best 0.0645 @ 7) 405s
+[2026-12-06 10:34:59] lora_lr2e-04_ld1_s0: epoch 9/20 loss -2.2729 val absrel_all 0.0646 (best 0.0645 @ 7) 408s
+[2026-12-06 10:41:46] lora_lr2e-04_ld1_s0: epoch 10/20 loss -2.3074 val absrel_all 0.0661 (best 0.0645 @ 7) 406s
+[2026-12-06 10:41:46] {"name": "lora_lr2e-04_ld1_s0", "spec": {"mode": "lora", "lambda_d": 1.0, "seed": 0, "lr": 0.0002, "name": "lora_lr2e-04_ld1_s0"}, "best_epoch": 7, "epochs_run": 10, "stopped": "early", "train_seconds": 4089, "best_val": {"val_absrel_all": 0.06453229203126952, "val_n_absrel_all": 464, "val_absrel_grass": 0.039245594635648695, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06610287557737107, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.25890273624844246, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.09184071406425204, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.0005173606098905873, "val_conf_median": 52.57737649617524}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-06 10:42:01] S2 lora_lr2e-04_ld1_s0: finished in 1.17 h
+[2026-12-06 10:42:02] S2: selected lora_lr2e-04_ld0.1_s0 (val absrel_all 0.0614)
+[2026-12-06 10:42:02] S3 head_ld0.1_s0: start
+[2026-12-06 10:43:42] head_ld0.1_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-06 10:49:01] head_ld0.1_s0: epoch 1/20 loss -1.6975 val absrel_all 0.0753 (best 0.0753 @ 1) 318s
+[2026-12-06 10:54:07] head_ld0.1_s0: epoch 2/20 loss -1.9326 val absrel_all 0.0763 (best 0.0753 @ 1) 305s
+[2026-12-06 10:59:12] head_ld0.1_s0: epoch 3/20 loss -1.9974 val absrel_all 0.0719 (best 0.0719 @ 3) 304s
+[2026-12-06 11:04:22] head_ld0.1_s0: epoch 4/20 loss -2.0423 val absrel_all 0.0700 (best 0.0700 @ 4) 310s
+[2026-12-06 11:09:38] head_ld0.1_s0: epoch 5/20 loss -2.0696 val absrel_all 0.0696 (best 0.0696 @ 5) 316s
+[2026-12-06 11:14:50] head_ld0.1_s0: epoch 6/20 loss -2.0933 val absrel_all 0.0687 (best 0.0687 @ 6) 311s
+[2026-12-06 11:20:03] head_ld0.1_s0: epoch 7/20 loss -2.1185 val absrel_all 0.0707 (best 0.0687 @ 6) 312s
+[2026-12-06 11:25:25] head_ld0.1_s0: epoch 8/20 loss -2.1352 val absrel_all 0.0687 (best 0.0687 @ 6) 321s
+[2026-12-06 11:30:47] head_ld0.1_s0: epoch 9/20 loss -2.1550 val absrel_all 0.0688 (best 0.0687 @ 6) 322s
+[2026-12-06 11:30:47] {"name": "head_ld0.1_s0", "spec": {"mode": "head", "lambda_d": 0.1, "seed": 0, "name": "head_ld0.1_s0"}, "best_epoch": 6, "epochs_run": 9, "stopped": "early", "train_seconds": 2820, "best_val": {"val_absrel_all": 0.06871833568230018, "val_n_absrel_all": 464, "val_absrel_grass": 0.04359357586142691, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.0703277228356821, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.25633147558718533, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.11514692338290893, "val_n_absrel_grass_far": 385, "val_conf_floor": 2.3998565109443808e-05, "val_conf_median": 47.92597498975951}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-06 11:31:07] S3 head_ld0.1_s0: finished in 0.82 h
+[2026-12-06 11:31:07] S3 lora_lr2e-04_ld0_s0: start
+[2026-12-06 11:33:01] lora_lr2e-04_ld0_s0: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-06 11:39:07] lora_lr2e-04_ld0_s0: epoch 1/20 loss -1.8907 val absrel_all 0.0675 (best 0.0675 @ 1) 365s
+[2026-12-06 11:45:10] lora_lr2e-04_ld0_s0: epoch 2/20 loss -2.1288 val absrel_all 0.0632 (best 0.0632 @ 2) 362s
+[2026-12-06 11:51:21] lora_lr2e-04_ld0_s0: epoch 3/20 loss -2.1909 val absrel_all 0.0635 (best 0.0632 @ 2) 371s
+[2026-12-06 11:57:33] lora_lr2e-04_ld0_s0: epoch 4/20 loss -2.2283 val absrel_all 0.0623 (best 0.0623 @ 4) 371s
+[2026-12-06 12:04:00] lora_lr2e-04_ld0_s0: epoch 5/20 loss -2.2614 val absrel_all 0.0632 (best 0.0623 @ 4) 386s
+[2026-12-06 12:10:31] lora_lr2e-04_ld0_s0: epoch 6/20 loss -2.2851 val absrel_all 0.0618 (best 0.0618 @ 6) 390s
+[2026-12-06 12:16:59] lora_lr2e-04_ld0_s0: epoch 7/20 loss -2.3130 val absrel_all 0.0616 (best 0.0616 @ 7) 387s
+[2026-12-06 12:23:40] lora_lr2e-04_ld0_s0: epoch 8/20 loss -2.3348 val absrel_all 0.0613 (best 0.0613 @ 8) 400s
+[2026-12-06 12:30:18] lora_lr2e-04_ld0_s0: epoch 9/20 loss -2.3551 val absrel_all 0.0617 (best 0.0613 @ 8) 397s
+[2026-12-06 12:37:07] lora_lr2e-04_ld0_s0: epoch 10/20 loss -2.3773 val absrel_all 0.0638 (best 0.0613 @ 8) 407s
+[2026-12-06 12:43:51] lora_lr2e-04_ld0_s0: epoch 11/20 loss -2.3985 val absrel_all 0.0619 (best 0.0613 @ 8) 403s
+[2026-12-06 12:43:51] {"name": "lora_lr2e-04_ld0_s0", "spec": {"mode": "lora", "lambda_d": 0.0, "seed": 0, "lr": 0.0002, "name": "lora_lr2e-04_ld0_s0"}, "best_epoch": 8, "epochs_run": 11, "stopped": "early", "train_seconds": 4240, "best_val": {"val_absrel_all": 0.06134141233477212, "val_n_absrel_all": 464, "val_absrel_grass": 0.039657204063954746, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06230469787682425, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.23288116222333488, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.10393363813184447, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.0, "val_conf_median": 46.85140667804356}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-06 12:44:11] S3 lora_lr2e-04_ld0_s0: finished in 1.22 h
+[2026-12-06 12:44:11] S3 lora_lr2e-04_ld0.1_s1: start
+[2026-12-06 12:45:57] lora_lr2e-04_ld0.1_s1: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-06 12:52:54] lora_lr2e-04_ld0.1_s1: epoch 1/20 loss -1.8766 val absrel_all 0.0661 (best 0.0661 @ 1) 417s
+[2026-12-06 12:59:41] lora_lr2e-04_ld0.1_s1: epoch 2/20 loss -2.1137 val absrel_all 0.0645 (best 0.0645 @ 2) 406s
+[2026-12-06 13:06:33] lora_lr2e-04_ld0.1_s1: epoch 3/20 loss -2.1747 val absrel_all 0.0633 (best 0.0633 @ 3) 412s
+[2026-12-06 13:13:16] lora_lr2e-04_ld0.1_s1: epoch 4/20 loss -2.2139 val absrel_all 0.0648 (best 0.0633 @ 3) 402s
+[2026-12-06 13:19:57] lora_lr2e-04_ld0.1_s1: epoch 5/20 loss -2.2397 val absrel_all 0.0650 (best 0.0633 @ 3) 400s
+[2026-12-06 13:26:41] lora_lr2e-04_ld0.1_s1: epoch 6/20 loss -2.2710 val absrel_all 0.0649 (best 0.0633 @ 3) 403s
+[2026-12-06 13:26:41] {"name": "lora_lr2e-04_ld0.1_s1", "spec": {"mode": "lora", "lambda_d": 0.1, "seed": 1, "lr": 0.0002, "name": "lora_lr2e-04_ld0.1_s1"}, "best_epoch": 3, "epochs_run": 6, "stopped": "early", "train_seconds": 2439, "best_val": {"val_absrel_all": 0.06331440831442442, "val_n_absrel_all": 464, "val_absrel_grass": 0.04042253808735575, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06455062926679467, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.2287090446201635, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.10207856201464488, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.00019839510171356297, "val_conf_median": 35.32360137536608}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-06 13:27:00] S3 lora_lr2e-04_ld0.1_s1: finished in 0.71 h
+[2026-12-06 13:27:00] S3 lora_lr2e-04_ld0.1_s2: start
+[2026-12-06 13:28:57] lora_lr2e-04_ld0.1_s2: epoch 0 (untrained) val absrel_all 0.1131
+[2026-12-06 13:35:51] lora_lr2e-04_ld0.1_s2: epoch 1/20 loss -1.8755 val absrel_all 0.0654 (best 0.0654 @ 1) 414s
+[2026-12-06 13:42:47] lora_lr2e-04_ld0.1_s2: epoch 2/20 loss -2.1042 val absrel_all 0.0628 (best 0.0628 @ 2) 415s
+[2026-12-06 13:49:43] lora_lr2e-04_ld0.1_s2: epoch 3/20 loss -2.1725 val absrel_all 0.0672 (best 0.0628 @ 2) 414s
+[2026-12-06 13:56:28] lora_lr2e-04_ld0.1_s2: epoch 4/20 loss -2.2131 val absrel_all 0.0646 (best 0.0628 @ 2) 404s
+[2026-12-06 14:02:55] lora_lr2e-04_ld0.1_s2: epoch 5/20 loss -2.2445 val absrel_all 0.0630 (best 0.0628 @ 2) 386s
+[2026-12-06 14:02:55] {"name": "lora_lr2e-04_ld0.1_s2", "spec": {"mode": "lora", "lambda_d": 0.1, "seed": 2, "lr": 0.0002, "name": "lora_lr2e-04_ld0.1_s2"}, "best_epoch": 2, "epochs_run": 5, "stopped": "early", "train_seconds": 2033, "best_val": {"val_absrel_all": 0.06283328395547615, "val_n_absrel_all": 464, "val_absrel_grass": 0.040658076701187006, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.06418844869357224, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.2319006964393411, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.10982733510128521, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.00015009847563862607, "val_conf_median": 40.562750110852306}, "epoch0_val": {"val_absrel_all": 0.11309516898433039, "val_n_absrel_all": 464, "val_absrel_grass": 0.0755111454670369, "val_n_absrel_grass": 461, "val_absrel_vegetation": 0.11541415175642852, "val_n_absrel_vegetation": 464, "val_absrel_edge_depth": 0.37256183344866317, "val_n_absrel_edge_depth": 323, "val_absrel_grass_far": 0.29705251633343993, "val_n_absrel_grass_far": 385, "val_conf_floor": 0.22131166565275606, "val_conf_median": 1.7872104012760623}}
+[2026-12-06 14:03:12] S3 lora_lr2e-04_ld0.1_s2: finished in 0.60 h
+[2026-12-06 14:03:12] queue end

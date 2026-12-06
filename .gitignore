@@ -3,7 +3,7 @@
 data/
 cache/
 checkpoints/
-runs/
+/runs/
 *.pt
 *.safetensors
 *.npz

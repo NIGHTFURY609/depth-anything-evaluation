@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "mode": "head",
+    "lambda_d": 0.1,
+    "seed": 0,
+    "name": "head_ld0.1_s0"
+  },
+  "best_epoch": 6,
+  "epochs_run": 9,
+  "stopped": "early",
+  "train_seconds": 2820,
+  "best_val": {
+    "val_absrel_all": 0.06871833568230018,
+    "val_n_absrel_all": 464,
+    "val_absrel_grass": 0.04359357586142691,
+    "val_n_absrel_grass": 461,
+    "val_absrel_vegetation": 0.0703277228356821,
+    "val_n_absrel_vegetation": 464,
+    "val_absrel_edge_depth": 0.25633147558718533,
+    "val_n_absrel_edge_depth": 323,
+    "val_absrel_grass_far": 0.11514692338290893,
+    "val_n_absrel_grass_far": 385,
+    "val_conf_floor": 2.3998565109443808e-05,
+    "val_conf_median": 47.92597498975951
+  },
+  "epoch0_val": {
+    "val_absrel_all": 0.11309516898433039,
+    "val_n_absrel_all": 464,
+    "val_absrel_grass": 0.0755111454670369,
+    "val_n_absrel_grass": 461,
+    "val_absrel_vegetation": 0.11541415175642852,
+    "val_n_absrel_vegetation": 464,
+    "val_absrel_edge_depth": 0.37256183344866317,
+    "val_n_absrel_edge_depth": 323,
+    "val_absrel_grass_far": 0.29705251633343993,
+    "val_n_absrel_grass_far": 385,
+    "val_conf_floor": 0.22131166565275606,
+    "val_conf_median": 1.7872104012760623
+  }
+}

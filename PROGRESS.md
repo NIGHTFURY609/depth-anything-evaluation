@@ -198,8 +198,28 @@ Settings, the review, the bug and the sanity outcomes are in DECISIONS.md (2026-
 - **Restart, 2026-12-05 12:47 UTC:** run 3 reached epoch 4 (best 0.0638), then hit the CUDA error twice: 43 s into epoch 5, and 6.5 min after the automatic resume. The queue stopped.
 - **Fix:** pinned memory turned off in the loader (DECISIONS.md, 2026-12-05). Run 3's partial outputs moved to `*_aborted-pinned` (checkpoints, `results/phase3/runs/`). Its TensorBoard folder `runs/lora_lr2e-04_ld0.5_s0` couldn't be moved while TensorBoard was open. Run 3 restarts from epoch 0. 201 tests pass.
 
+- **No crashes after the pinning fix.** Epochs took about 6.3-6.9 min, against 7-7.5 min with pinning.
+- **Queue finished 2026-12-06 14:03 UTC.** All 9 runs stopped early, after 5-14 epochs; 9.7 h of training including the aborted attempt. Full table: `results/phase3/summary.md`. Per-epoch logs: `results/phase3/runs/*/log.csv` (committed from 2026-12-06; `.gitignore`'s `runs/` was anchored to `/runs/` so it no longer hid them).
+- **Selections (pre-fixed rule, val AbsRel all):** S1 picked lr 2e-4 (0.0623, against 0.0627 and 0.0633). S2 picked λd 0.1 (0.0614, against 0.0623 and 0.0645). Main model: `lora_lr2e-04_ld0.1_s0`.
+- **S3:**
+
+  | Run | Val AbsRel all | Far grass |
+  | --- | --- | --- |
+  | Main, seed 0 | 0.0614 | 0.1014 |
+  | Main, seed 1 | 0.0633 | 0.1021 |
+  | Main, seed 2 | 0.0628 | 0.1098 |
+  | No distillation (λd 0) | 0.0613 | 0.1039 |
+  | Head only | 0.0687 | 0.1151 |
+
+  Against zero-shot: 0.1131 all, 0.2971 far grass.
+- **Reading, val only and not yet checked by the full evaluation:**
+  - The seed spread (0.0614-0.0633) is as large as the lr and λd differences that decided S1 and S2. The selections follow the rule but aren't meaningful rankings. Report the main model as mean ± spread over 3 seeds.
+  - Distillation doesn't help overall AbsRel: λd 0 gives 0.0613 against 0.0614.
+  - Training AbsRel kept falling while val flattened from about epoch 5, so overfitting was mild. Early stopping and best-epoch checkpoints handled it.
+  - The best-epoch val numbers are optimistically biased by selection; test in Phase 4 is the unbiased number.
+
 ### Next
 
-1. The author finishes the queue (`docs/phase3-runbook.md`), runs `scripts/phase3_summary.py`, commits `results/phase3/`, and hands back with "Phase 3 runs finished. Read results/phase3/summary.md."
+1. ~~The author finishes the queue (`docs/phase3-runbook.md`), runs `scripts/phase3_summary.py`, commits `results/phase3/`, and hands back with "Phase 3 runs finished. Read results/phase3/summary.md."~~ Done 2026-12-06. The author is to back up the `best_val.pt` files outside WSL.
 2. Claude checks the summary against the logs and caches val predictions for the selected checkpoints. Then it runs `scripts/eval.py --split val --out results/phase3/val`, and checks on val whether fine-tuning removes the far-grass compression or only moves it.
 3. In Phase 4, Claude runs the frozen `scripts/eval.py` on test for the checkpoints, with `--out` so the Phase 2 tables stay as they are.
