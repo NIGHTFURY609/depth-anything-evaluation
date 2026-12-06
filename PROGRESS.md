@@ -218,8 +218,34 @@ Settings, the review, the bug and the sanity outcomes are in DECISIONS.md (2026-
   - Training AbsRel kept falling while val flattened from about epoch 5, so overfitting was mild. Early stopping and best-epoch checkpoints handled it.
   - The best-epoch val numbers are optimistically biased by selection; test in Phase 4 is the unbiased number.
 
+### Phase 3 val evaluation (2026-12-06)
+
+The frozen `scripts/eval.py --split val --out results/phase3/val` was run at `0a75aa1` with a clean tree on zero-shot DA3-S and DA3-B, the main model (3 seeds), no distillation and head-only. Val predictions are cached under `pred/<run>/`, 464 frames each, with 0 frames skipped. Per-image rows are git-ignored as in Phase 2.
+- **Consistency check:** the main model's median-aligned numbers match the training validator exactly (all 0.061, far grass 0.101, `edge_depth` 0.227).
+- **Accuracy (LiDAR labels, gt, AbsRel):**
+
+  | Model | Align | All | `edge_depth` | Grass 20-80 m | Far-grass phantom | Far-grass δ1 |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | DA3-S zero-shot | median | 0.113 | 0.373 | 0.297 | 0.844 | 0.156 |
+  | DA3-S zero-shot | huber | 0.091 | 0.413 | 0.151 | 0.254 | - |
+  | DA3-B zero-shot | median | 0.099 | 0.417 | 0.177 | 0.398 | 0.592 |
+  | Head only | median | 0.069 | 0.256 | 0.115 | 0.100 | 0.870 |
+  | Main, seeds 0/1/2 | median | 0.061/0.063/0.063 | 0.227/0.229/0.232 | 0.101/0.102/0.110 | 0.09-0.12 | 0.87-0.90 |
+  | Main, seed 0 | huber | 0.055 | 0.229 | 0.069 | 0.036 | - |
+  | No distillation | median | 0.061 | 0.233 | 0.104 | 0.095 | 0.890 |
+
+- **Paired against zero-shot DA3-S (median):** every fine-tuned model improves AbsRel on all pixels (main seed 0 −0.052 [−0.065, −0.040]) and at depth edges (−0.145 [−0.196, −0.108]). All 95% CIs exclude 0. DA3-B, by contrast, is worse than DA3-S at edges (+0.044).
+- **Far-grass compression: mostly removed, not moved.**
+  - The phantom rate falls from 84% to 9-12%.
+  - The extra gain from scale-and-shift over median shrinks from 0.146 (0.297 → 0.151) to about 0.03 (0.101 → 0.069). Some distance-dependent compression remains.
+  - The error didn't flip to the far side: far-grass overshoot is 0.011-0.015, against 0.001 zero-shot.
+  - Near and mid grass improve as well (0-10 m 0.048 → 0.030; 10-20 m 0.111 → 0.055).
+- **Edges:** median AbsRel falls 0.373 → 0.227, mostly from fewer overshoots (0.402 → 0.196). The edge phantom rate stays at about 0.19.
+- **Confidence (median):** AUROC 0.929 → 0.943-0.948 and AUSE 0.021 → 0.011, so it ranks bad pixels slightly better. AURG falls 0.052 → 0.028 because there is less error left to remove. Confidence now targets relative error rather than DA3's original objective (DECISIONS.md, deferred notes).
+- **Distillation:** no measurable effect on any of these metrics (λd 0 matches λd 0.1).
+
 ### Next
 
 1. ~~The author finishes the queue (`docs/phase3-runbook.md`), runs `scripts/phase3_summary.py`, commits `results/phase3/`, and hands back with "Phase 3 runs finished. Read results/phase3/summary.md."~~ Done 2026-12-06. The author is to back up the `best_val.pt` files outside WSL.
-2. Claude checks the summary against the logs and caches val predictions for the selected checkpoints. Then it runs `scripts/eval.py --split val --out results/phase3/val`, and checks on val whether fine-tuning removes the far-grass compression or only moves it.
+2. ~~Claude checks the summary against the logs and caches val predictions for the selected checkpoints. Then it runs `scripts/eval.py --split val --out results/phase3/val`, and checks on val whether fine-tuning removes the far-grass compression or only moves it.~~ Done 2026-12-06; see "Phase 3 val evaluation" above.
 3. In Phase 4, Claude runs the frozen `scripts/eval.py` on test for the checkpoints, with `--out` so the Phase 2 tables stay as they are.

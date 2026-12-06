@@ -24,7 +24,7 @@ __pycache__/
 .venv/
 
 # Per-image evaluation rows, rebuilt from the caches by scripts/eval.py
-results/phase2/*/*_per_image.csv.gz
+results/phase[23]/*/*_per_image.csv.gz
 
 zero_shot_offroad_depth_ieee-0.1.pdf
 zero_shot_offroad_depth_ieee-0.1.tex
